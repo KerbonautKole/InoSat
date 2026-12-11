@@ -1,5 +1,5 @@
 # InoSat
 ##
   <div align="center">
-    <h1>poop</h1>
+    <h1>InoSat</h1>
   <div></div>
