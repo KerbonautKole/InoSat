@@ -9,9 +9,11 @@
 
 <p align="left">
 ---
+  
 ║ 12.14.2026: Set Up TailScale SSH and tested the Raspberry Pi Camera. ║
 
 
 <img width="1663" height="935" alt="ProPho" src="https://github.com/user-attachments/assets/0fee7504-7c42-4875-a08a-a8844e918226" />
+
 ---
 </p>
