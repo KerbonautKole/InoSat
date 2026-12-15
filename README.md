@@ -10,8 +10,10 @@
 <p align="left">
 <hr>
 <hr>
+  
 ### 12.14.2026
 #### Set Up TailScale SSH and Miniforge. Tested the Raspberry Pi Camera
+
 <hr>
 
 
