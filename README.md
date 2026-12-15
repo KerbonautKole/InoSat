@@ -6,3 +6,8 @@
 
 <img width="400" height="400" alt="MISHRA_YAN_VANDOLEN_HUDGINS-1" src="https://github.com/user-attachments/assets/ba1817ff-468a-4cb3-89a5-1d5d5e31dffc" />
 </p>
+
+<p align="left">
+12.14.2026: Set Up TailScale SSH and tested the Raspberry Pi Camera.
+<img width="1663" height="935" alt="ProPho" src="https://github.com/user-attachments/assets/0fee7504-7c42-4875-a08a-a8844e918226" />
+</p>
