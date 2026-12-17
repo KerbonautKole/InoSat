@@ -6,6 +6,13 @@
 
 <img width="400" height="400" alt="MISHRA_YAN_VANDOLEN_HUDGINS-1" src="https://github.com/user-attachments/assets/ba1817ff-468a-4cb3-89a5-1d5d5e31dffc" />
 </p>
+<p>
+A FlatSat built for the 2026-2027 MIT BWSI Build A CubeSat Challenge. Named InoSat after the Greek goddess of the sea. Built by the Suborbital Hardware Utilization Group (SHUG):
+- Knox H
+- Pravin M
+- Wyatt V
+- Ray Y
+</p>
 
 <p align="left">
 <hr>
