@@ -12,7 +12,16 @@
 <hr>
   
 ### 12.14.2026
-#### Set Up TailScale SSH and Miniforge. Tested the Raspberry Pi Camera
+#### Set Up TailScale SSH and Miniforge. Tested the Raspberry Pi Camera.
+
+- Fixed TailScale to allow other users to SSH into the Raspberry Pi.
+- Set up Anaconda on the Raspberry Pi using Miniforge.
+  - Anaconda and Miniconda cause a mismatched architecture due to Raspberry Pi's arm.
+- Installed mc (Midnight Commander) and timg.
+- Created **camera_test.py**, which takes a picture using the **picamzero** package.
+  - Although the BWSI Python course recommends Anaconda, using a conda environment makes using the C++ library **libcamera** complicated. **Libcamera** is necessary for **picamzero** and **picamera2**. Because of this, we installed libcamera globally and used the global environment to run **camera_test.py**.
+- Ran **camera_test.py** and got **ProPho.jpg** as an output.
+  - The original **ProPho.jpg** was accidentally overwritten, so the **ProPho.png** in the */python/* directory of this repo is a screenshot I took prior.
 
 <hr>
 
