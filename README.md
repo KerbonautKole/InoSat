@@ -21,7 +21,7 @@
 - Created **camera_test.py**, which takes a picture using the **picamzero** package.
   - Although the BWSI Python course recommends Anaconda, using a conda environment makes using the C++ library **libcamera** complicated. **Libcamera** is necessary for **picamzero** and **picamera2**. Because of this, we installed libcamera globally and used the global environment to run **camera_test.py**.
 - Ran **camera_test.py** and got **ProPho.jpg** as an output.
-  - The original **ProPho.jpg** was accidentally overwritten, so the **ProPho.png** in the */python/* directory of this repo is a screenshot I took prior.
+  - The original **ProPho.jpg** was accidentally overwritten, so the **ProPho.png** in the */python/* directory of this repo is a screenshot I (Vinnie) took prior.
 
 <hr>
 
