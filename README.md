@@ -9,7 +9,7 @@
 <p>
 A FlatSat built for the 2026-2027 MIT BWSI Build A CubeSat Challenge. Named InoSat after the Greek goddess of the sea. Built by the Suborbital Hardware Utilization Group (SHUG):
   
-- Knox H
+- Knox H (knoxhudgins)
 - Pravin M (KerbonautKole)
 - Wyatt V (wvandolen)
 - Ray Y (rayy6220yan)
