@@ -12,7 +12,7 @@ A FlatSat built for the 2026-2027 MIT BWSI Build A CubeSat Challenge. Named InoS
 - Knox H
 - Pravin M
 - Wyatt V    wvandolen
-- Ray Y
+- Ray Y (rayy6220yan)
   
 </p>
 
