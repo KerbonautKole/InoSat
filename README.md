@@ -32,10 +32,23 @@ A FlatSat built for the 2026-2027 MIT BWSI Build A CubeSat Challenge. Named InoS
 - Ran **camera_test.py** and got **ProPho.jpg** as an output.
   - The original **ProPho.jpg** was accidentally overwritten, so the **ProPho.png** in the */python/* directory of this repo is a screenshot I (Vinnie) took prior.
 
-<hr>
 
 
 <img width="1663" height="935" alt="ProPho" src="https://github.com/user-attachments/assets/0fee7504-7c42-4875-a08a-a8844e918226" />
 
 <hr>
+
+### 12.17.2026
+#### Created a new camera test Python script. Took a team photo.
+
+- Created **camera_test_2.py**.
+  - **camera_test_2.py** uses **picamera2** instead of **picamzero**.
+- Took team photo.
+  - Team photo is named **ProPho2.jpg**.
+
+<img width="4608" height="2592" alt="ProPho2" src="https://github.com/user-attachments/assets/85ec1e39-e425-4380-bdef-479f92935eeb" />
+
+<hr>
+
+
 </p>
